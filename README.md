@@ -25,7 +25,7 @@
 <br/><br/>
 
 <a href="https://sanhaphoj.vercel.app/#works">
-  <img src="assets/tickets.svg" width="100%" alt="Projects: Fall detection IoT system, Yala municipality systems, e-document system, vehicle booking, school timetable scheduler" />
+  <img src="assets/tickets.svg" width="100%" alt="Projects: Yala municipality systems, e-document system, vehicle booking, school timetable scheduler" />
 </a>
 
 <br/><br/>
