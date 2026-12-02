@@ -14,9 +14,36 @@
 
 ### `> whoami`
 
-สวัสดีครับ ผม **สัณหพจน์ พานิชกรณ์ (Sanhaphoj Panichagorn)** ทำงานสาย **IT Helpdesk** ที่ดูแลให้ผู้ใช้ในองค์กรทำงานได้ไม่สะดุด เป็น **IoT Developer** ที่สร้างระบบใช้แก้ปัญหาจริง และเป็น **Full Stack Developer** พัฒนาเว็บแอปครบทั้งหน้าบ้านและหลังบ้าน
+สวัสดีครับ ผม **สัณหพจน์ พานิชกรณ์ (Sanhaphoj Panichagorn)** นักพัฒนาเว็บ & ฝ่ายเทคนิคระบบไอที จาก **จังหวัดยะลา** — ปัจจุบันเป็นลูกจ้างโครงการ **IT Helpdesk + Full Stack Developer** ที่ **เทศบาลนครยะลา** พัฒนาระบบที่ใช้งานจริงให้สำนักสาธารณสุขและสิ่งแวดล้อม
 
-**Sanhaphoj Panichagorn** is an IT Helpdesk specialist, IoT developer and Full Stack Developer based in Thailand — resolving hardware, software and network issues for end users, and building IoT and web systems used in production, including systems for the Public Health & Environment Office of Yala City Municipality.
+**Sanhaphoj Panichagorn** is a Full Stack Developer and IT Helpdesk specialist from Yala, Thailand — currently at Yala City Municipality building internal systems for the Public Health & Environment Office, previously IT Helpdesk at Banyan Tree Bangkok, with a Bachelor's degree in Information Technology from KMUTNB.
+
+### `> cat experience.log`
+
+| ช่วงเวลา | ตำแหน่ง | องค์กร |
+|:--|:--|:--|
+| **2024 – ปัจจุบัน** | ลูกจ้างโครงการ IT Helpdesk + Full Stack Developer (Junior) | เทศบาลนครยะลา · Yala City Municipality |
+| **2024** (4 เดือน) | IT Helpdesk | Banyan Tree Bangkok |
+
+<details>
+<summary><b>ระบบที่พัฒนาให้สำนักสาธารณสุขและสิ่งแวดล้อม เทศบาลนครยะลา</b></summary>
+
+- ระบบบริหารจัดการโครงการสำนักสาธารณสุขและสิ่งแวดล้อม (ภายใน)
+- ระบบติดตามและแสดงผลข้อมูลตัวชี้วัด สำนักสาธารณสุขและสิ่งแวดล้อม
+- ระบบวิเคราะห์ความพึงพอใจของประชาชนต่อพนักงานที่ให้บริการ (ภายใน)
+- ระบบบริหารจัดการงานกายภาพบำบัดอัจฉริยะ (ภายใน)
+- ระบบบริหารจัดการงานแพทย์แผนไทย-จีน (ภายใน)
+
+</details>
+
+### `> cat education.dat`
+
+| ปี | วุฒิ | สถาบัน |
+|:--|:--|:--|
+| **2021 – 2023** | ปริญญาตรี สาขาเทคโนโลยีสารสนเทศ | มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ (KMUTNB) |
+| **2019 – 2021** | ประกาศนียบัตรวิชาชีพ สาขาเทคโนโลยีสารสนเทศ | สถาบันเทคโนโลยีจิตรลดา |
+
+**Certificates:** Google Cybersecurity Certificate · AI Professional Certificate (Google) · CCEP — Certified Cybersecurity Educator Professional
 
 <div align="center">
 
@@ -32,7 +59,7 @@
 
 ### `> stack --installed`
 
-<img src="https://skillicons.dev/icons?i=nextjs,supabase,laravel,tailwind,bootstrap,js,html,css,py,threejs,git,github,vercel,vscode&perline=7" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=nextjs,react,angular,vue,vite,tailwind,bootstrap,dotnet,php,laravel,py,java,js,dart,kotlin,html,css,postgres,mysql,firebase,supabase,arduino,figma,blender,ps,pr,ai,git&perline=10" alt="Tech stack: Next.js, React, Angular, Vue, Vite, Tailwind, Bootstrap, .NET, PHP, Laravel, Python, Java, JavaScript, Dart, Kotlin, HTML, CSS, PostgreSQL, MySQL, Firebase, Supabase, Arduino, Figma, Blender, Photoshop, Premiere Pro, Illustrator, Git" />
 
 <br/><br/>
 
