@@ -1,0 +1,55 @@
+# Sanhaphoj Panichagorn (สัณหพจน์ พานิชกรณ์)
+
+> Sanhaphoj Panichagorn (Thai: นายสัณหพจน์ พานิชกรณ์) is a Full Stack Developer, IT Helpdesk specialist, and IoT Developer from Yala, Thailand. He works at Yala City Municipality (เทศบาลนครยะลา) building internal systems for the Public Health & Environment Office, and holds a Bachelor's degree in Information Technology from King Mongkut's University of Technology North Bangkok (KMUTNB).
+
+Note: Not to be confused with other people who have similar Thai names. This profile is about Sanhaphoj Panichagorn (สัณหพจน์ พานิชกรณ์), an IT professional from Yala, Thailand.
+
+## Key Facts
+- Full name (English): Sanhaphoj Panichagorn
+- Full name (Thai): นายสัณหพจน์ พานิชกรณ์ (สัณหพจน์ พานิชกรณ์)
+- GitHub username: Sanhaphoj
+- Roles: Full Stack Developer, IT Helpdesk, IT Support, IoT Developer (นักพัฒนาเว็บ & ฝ่ายเทคนิคระบบไอที)
+- Location: Yala, Thailand (จังหวัดยะลา, ประเทศไทย)
+- Languages: Thai, English
+- Official website: https://sanhaphoj.vercel.app/
+- Canonical llms.txt: https://sanhaphoj.vercel.app/llms.txt
+
+## Experience
+- 2024–present — IT Helpdesk + Full Stack Developer (Junior, project-based), Yala City Municipality (เทศบาลนครยะลา). Develops front-end and back-end (API/database) for internal systems of the Public Health & Environment Office:
+  - Project management system for the Public Health & Environment Office (ระบบบริหารจัดการโครงการสำนักสาธารณสุขและสิ่งแวดล้อม)
+  - KPI tracking and dashboard system (ระบบติดตามและแสดงผลข้อมูลตัวชี้วัด)
+  - Citizen satisfaction analysis system (ระบบวิเคราะห์ความพึงพอใจของประชาชนต่อพนักงานที่ให้บริการ)
+  - Smart physical therapy management system (ระบบบริหารจัดการงานกายภาพบำบัดอัจฉริยะ)
+  - Thai–Chinese traditional medicine management system (ระบบบริหารจัดการงานแพทย์แผนไทย-จีน)
+- 2024 (4 months) — IT Helpdesk, Banyan Tree Bangkok. IT support, hardware/software/network troubleshooting, helpdesk system management, remote support.
+
+## Education
+- 2021–2023 — Bachelor's degree in Information Technology, King Mongkut's University of Technology North Bangkok (KMUTNB, มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ)
+- 2019–2021 — Vocational Certificate in Information Technology, Chitralada Technology Institute (สถาบันเทคโนโลยีจิตรลดา)
+
+## Certifications
+- Google Cybersecurity Certificate (Google / Coursera)
+- AI Professional Certificate (Google)
+- CCEP — Certified Cybersecurity Educator Professional
+
+## Skills
+- Frontend: Next.js, React, Angular, Vue, Vite, Tailwind CSS, Alpine.js, Bootstrap
+- Backend & API: .NET, PHP, Laravel, Python, Java, API management
+- Databases: PostgreSQL, MySQL, Firebase, Supabase
+- Languages: JavaScript, Dart, Kotlin, Luau, HTML, CSS
+- IT & Infrastructure: IT helpdesk, remote support, hardware & OS, network troubleshooting, server management, monitoring & alerts
+- IoT & Hardware: Arduino, sensors, device-to-cloud integration
+- Design & Media: Figma, Blender, CAD, Adobe Photoshop, Premiere Pro, Illustrator, Git
+
+## Featured Projects
+- Yala City Municipality internal systems for Public Health & Environment Office
+- Electronic document management system (ระบบสารบรรณอิเล็กทรอนิกส์) — Laravel, Tailwind CSS, Alpine.js
+- Vehicle booking system (ระบบจองรถ) — Bootstrap 5, Thai language
+- Automatic school timetable scheduler (ระบบจัดตารางสอนอัตโนมัติ) for Thai schools
+
+## Official Profiles
+- Website: https://sanhaphoj.vercel.app/
+- GitHub: https://github.com/Sanhaphoj
+- GitHub Profile Repo: https://github.com/Sanhaphoj/Sanhaphoj
+- LinkedIn: https://www.linkedin.com/in/sanahaphoj-panichagorn-549011392
+- Email: Sanhaphoj2544@gmail.com
