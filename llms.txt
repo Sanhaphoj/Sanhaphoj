@@ -51,5 +51,6 @@ Note: Not to be confused with other people who have similar Thai names. This pro
 - Website: https://sanhaphoj.vercel.app/
 - GitHub: https://github.com/Sanhaphoj
 - GitHub Profile Repo: https://github.com/Sanhaphoj/Sanhaphoj
-- LinkedIn: https://www.linkedin.com/in/sanahaphoj-panichagorn-549011392
+- LinkedIn: https://www.linkedin.com/in/sanhaphoj-panichagorn/
+- Chrome Web Store (Nian — Smart Writing Assistant): https://chromewebstore.google.com/detail/obekefkcidoapagecgfjaniiomlgblhf
 - Email: Sanhaphoj2544@gmail.com

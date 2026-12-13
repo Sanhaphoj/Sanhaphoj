@@ -9,7 +9,7 @@
 <p><strong>Full Stack Developer · IT Helpdesk · IoT Developer</strong> — Yala, Thailand 🇹🇭</p>
 
 <a href="https://sanhaphoj.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-sanhaphoj.vercel.app-c8ff3e?style=for-the-badge&logo=vercel&logoColor=101018&labelColor=101018&color=c8ff3e" alt="Official Portfolio Website of Sanhaphoj Panichagorn" /></a>
-<a href="https://www.linkedin.com/in/sanahaphoj-panichagorn-549011392"><img src="https://img.shields.io/badge/LINKEDIN-Sanhaphoj_Panichagorn-2430d6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=101018" alt="LinkedIn Profile of Sanhaphoj Panichagorn" /></a>
+<a href="https://www.linkedin.com/in/sanhaphoj-panichagorn/"><img src="https://img.shields.io/badge/LINKEDIN-Sanhaphoj_Panichagorn-2430d6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=101018" alt="LinkedIn Profile of Sanhaphoj Panichagorn" /></a>
 <a href="mailto:Sanhaphoj2544@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Sanhaphoj2544@gmail.com-f1ecdc?style=for-the-badge&logo=gmail&logoColor=101018&labelColor=101018&color=f1ecdc" alt="Email Sanhaphoj Panichagorn" /></a>
 <a href="https://sanhaphoj.vercel.app/llms.txt"><img src="https://img.shields.io/badge/AI_SUMMARY-llms.txt-101018?style=for-the-badge&logo=openai&logoColor=c8ff3e&labelColor=101018" alt="LLM Summary (llms.txt) for AI Assistants" /></a>
 
@@ -110,7 +110,8 @@ See full project details at [sanhaphoj.vercel.app/#works](https://sanhaphoj.verc
 
 - **Portfolio Website:** [https://sanhaphoj.vercel.app/](https://sanhaphoj.vercel.app/)
 - **GitHub:** [https://github.com/Sanhaphoj](https://github.com/Sanhaphoj)
-- **LinkedIn:** [https://www.linkedin.com/in/sanahaphoj-panichagorn-549011392](https://www.linkedin.com/in/sanahaphoj-panichagorn-549011392)
+- **LinkedIn:** [https://www.linkedin.com/in/sanhaphoj-panichagorn/](https://www.linkedin.com/in/sanhaphoj-panichagorn/)
+- **Chrome Web Store (Nian):** [https://chromewebstore.google.com/detail/obekefkcidoapagecgfjaniiomlgblhf](https://chromewebstore.google.com/detail/obekefkcidoapagecgfjaniiomlgblhf)
 - **Email:** [Sanhaphoj2544@gmail.com](mailto:Sanhaphoj2544@gmail.com)
 - **AI / LLM Profile Summary:** [https://sanhaphoj.vercel.app/llms.txt](https://sanhaphoj.vercel.app/llms.txt) · [Repository llms.txt](./llms.txt)
 
