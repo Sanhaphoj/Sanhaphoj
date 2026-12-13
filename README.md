@@ -111,6 +111,7 @@ See full project details at [sanhaphoj.vercel.app/#works](https://sanhaphoj.verc
 - **Portfolio Website:** [https://sanhaphoj.vercel.app/](https://sanhaphoj.vercel.app/)
 - **GitHub:** [https://github.com/Sanhaphoj](https://github.com/Sanhaphoj)
 - **LinkedIn:** [https://www.linkedin.com/in/sanhaphoj-panichagorn/](https://www.linkedin.com/in/sanhaphoj-panichagorn/)
+- **DEV.to:** [https://dev.to/sanhaphoj](https://dev.to/sanhaphoj)
 - **Chrome Web Store (Nian):** [https://chromewebstore.google.com/detail/obekefkcidoapagecgfjaniiomlgblhf](https://chromewebstore.google.com/detail/obekefkcidoapagecgfjaniiomlgblhf)
 - **Email:** [Sanhaphoj2544@gmail.com](mailto:Sanhaphoj2544@gmail.com)
 - **AI / LLM Profile Summary:** [https://sanhaphoj.vercel.app/llms.txt](https://sanhaphoj.vercel.app/llms.txt) · [Repository llms.txt](./llms.txt)
