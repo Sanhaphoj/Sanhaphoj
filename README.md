@@ -100,6 +100,15 @@ See full project details at [sanhaphoj.vercel.app/#works](https://sanhaphoj.verc
 | **2019 – 2021** | Vocational Certificate in Information Technology (ประกาศนียบัตรวิชาชีพ สาขาเทคโนโลยีสารสนเทศ) | Chitralada Technology Institute (สถาบันเทคโนโลยีจิตรลดา) |
 
 **Certifications (ใบรับรองวิชาชีพ):**
+
+<p align="center">
+  <img src="assets/certs/google-cybersecurity.png" width="180" alt="Google Cybersecurity Certificate — Google / Coursera (Sanhaphoj Panichagorn)" />
+  &nbsp;
+  <img src="assets/certs/google-ai-professional.png" width="180" alt="AI Professional Certificate — Google (Sanhaphoj Panichagorn)" />
+  &nbsp;
+  <img src="assets/certs/ccep.png" width="180" alt="CCEP — Certified Cybersecurity Educator Professional (Sanhaphoj Panichagorn)" />
+</p>
+
 - **Google Cybersecurity Certificate** (Google / Coursera)
 - **AI Professional Certificate** (Google)
 - **CCEP** — Certified Cybersecurity Educator Professional
